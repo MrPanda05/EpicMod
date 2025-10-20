@@ -1,0 +1,14 @@
+{
+  "item.epicmod.sapphire": "Sapphire",
+  "item.epicmod.raw_sapphire": "Raw Sapphire",
+  "block.epicmod.sapphire_block": "Block of Sapphire",
+  "block.epicmod.raw_sapphire_block": "Raw Block of Sapphire",
+  "block.epicmod.sapphire_ore": "Block of Sapphire Ore",
+  "block.epicmod.deepslate_sapphire_ore": "Block of Deepslate Sapphire Ore",
+  "block.epicmod.nether_sapphire_ore": "Block of Nether Sapphire Ore",
+  "block.epicmod.end_sapphire_ore": "Block of End Sapphire Ore",
+
+
+
+  "creativetab_epic_tab": "Epic tab"
+}
